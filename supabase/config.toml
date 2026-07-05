@@ -1,0 +1,7 @@
+project_id = "ezbbyoijdizpanojlwaf"
+
+[functions.batting-recommend]
+verify_jwt = false
+
+[functions.bowling-recommend]
+verify_jwt = false

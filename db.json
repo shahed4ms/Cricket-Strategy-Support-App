@@ -1,0 +1,228 @@
+{
+  "users": [
+    {
+      "id": "308486a5-58a6-4bf2-85de-65f4bd2f6d2f",
+      "email": "shahedsharfi@gmail.com",
+      "name": "Shahed MS",
+      "avatar_url": "https://lh3.googleusercontent.com/a/ACg8ocLM18C78MlMnwW3uBD4e_EeWDlBbf35GwsCCc6ZiPFfxd8IAzC4=s96-c",
+      "created_at": "2026-03-24T04:03:47.655Z"
+    }
+  ],
+  "history": [
+    {
+      "id": "60c4fe33-a08b-4e15-8b2c-7713aec0d68b",
+      "userId": "79fc60c9-ac3b-49b8-a238-2c5a51aa4463",
+      "type": "batting",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "rhb",
+        "ball_type": "off_spin",
+        "ball_variation": "Doosra",
+        "spin_turn_angle": "5-10",
+        "ball_speed": "60-80"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Paddle Sweep",
+          "confidence": 86,
+          "matchCount": 23,
+          "description": "Data unavailable"
+        }
+      ],
+      "created_at": "2026-03-14T07:35:15.147Z"
+    },
+    {
+      "id": "7f9e81d9-245b-47c7-be95-a6424db481be",
+      "userId": "79fc60c9-ac3b-49b8-a238-2c5a51aa4463",
+      "type": "batting",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "rhb",
+        "ball_type": "fast",
+        "ball_variation": "Yorker",
+        "spin_turn_angle": "0-5",
+        "ball_speed": "60-80"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Straight Drive",
+          "confidence": 86,
+          "matchCount": 36,
+          "description": "Data unavailable"
+        }
+      ],
+      "created_at": "2026-03-19T15:51:24.142Z"
+    },
+    {
+      "id": "913dc7e9-c888-4fef-9f0e-bbcd06adcc44",
+      "userId": "79fc60c9-ac3b-49b8-a238-2c5a51aa4463",
+      "type": "batting",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "rhb",
+        "ball_type": "fast",
+        "ball_variation": "Yorker",
+        "spin_turn_angle": "0-5",
+        "ball_speed": "60-80"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Straight Drive",
+          "confidence": 86,
+          "matchCount": 36,
+          "description": "Data unavailable"
+        }
+      ],
+      "created_at": "2026-03-19T15:51:30.500Z"
+    },
+    {
+      "id": "1e8a20fb-585b-465a-9f11-4c69247c5412",
+      "userId": "79fc60c9-ac3b-49b8-a238-2c5a51aa4463",
+      "type": "bowling",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "rhb",
+        "ball_type": "off_spin",
+        "shot": "Cover Drive"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Cover Drive",
+          "ball_speed": "medium",
+          "counter_variations": [
+            "Off Break",
+            "Arm Ball",
+            "Doosra"
+          ],
+          "field_positions": [
+            "Cover",
+            "Extra Cover",
+            "Mid-off",
+            "Deep Extra Cover",
+            "Long Off"
+          ],
+          "confidence": 85
+        }
+      ],
+      "created_at": "2026-03-19T15:51:55.844Z"
+    },
+    {
+      "id": "b2497274-acb3-4a68-82ab-ec94a777b586",
+      "userId": "308486a5-58a6-4bf2-85de-65f4bd2f6d2f",
+      "type": "batting",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "lhb",
+        "ball_type": "fast",
+        "ball_variation": "Out Swing",
+        "spin_turn_angle": "0-5"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Cover Drive",
+          "confidence": 94,
+          "matchCount": 28,
+          "description": "Data unavailable"
+        }
+      ],
+      "created_at": "2026-03-24T04:30:01.871Z"
+    },
+    {
+      "id": "49285e68-fe5b-45b5-8c2e-3b0fbb436b1b",
+      "userId": "308486a5-58a6-4bf2-85de-65f4bd2f6d2f",
+      "type": "bowling",
+      "inputData": {
+        "batsman_style": "lhb",
+        "bowler_style": "rhb",
+        "ball_type": "leg_spin",
+        "shot": "Leg Glance"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Leg Glance",
+          "ball_speed": "medium",
+          "counter_variations": [
+            "Leg Break",
+            "Googly",
+            "Top Spinner"
+          ],
+          "field_positions": [
+            "Leg Slip",
+            "Leg Gully",
+            "Fine Leg",
+            "Deep Fine Leg",
+            "Square Leg"
+          ],
+          "confidence": 92
+        }
+      ],
+      "created_at": "2026-03-24T04:30:17.611Z"
+    },
+    {
+      "id": "fcf90d18-93b4-4bbf-b510-9bbdfe037c17",
+      "userId": "308486a5-58a6-4bf2-85de-65f4bd2f6d2f",
+      "type": "batting",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "lhb",
+        "ball_type": "leg_spin",
+        "ball_variation": "Doosra",
+        "spin_turn_angle": "5-10",
+        "ball_speed": "60-80"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Paddle Sweep",
+          "confidence": 86,
+          "matchCount": 23,
+          "description": "Data unavailable"
+        }
+      ],
+      "created_at": "2026-03-26T05:51:45.617Z"
+    },
+    {
+      "id": "d3fc2949-4606-455f-ab91-ece166b6a283",
+      "userId": "308486a5-58a6-4bf2-85de-65f4bd2f6d2f",
+      "type": "batting",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "lhb",
+        "ball_type": "leg_spin",
+        "ball_variation": "Doosra",
+        "spin_turn_angle": "10-15",
+        "ball_speed": "80-100"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Sweep Shot",
+          "confidence": 86,
+          "matchCount": 23,
+          "description": "Data unavailable"
+        }
+      ],
+      "created_at": "2026-04-20T04:04:57.539Z"
+    },
+    {
+      "id": "a4835a86-ba06-4a84-a1cb-5bc1d6791df6",
+      "userId": "308486a5-58a6-4bf2-85de-65f4bd2f6d2f",
+      "type": "batting",
+      "inputData": {
+        "batsman_style": "rhb",
+        "bowler_style": "lhb",
+        "ball_type": "leg_spin",
+        "ball_variation": "Googly",
+        "spin_turn_angle": "10-15",
+        "ball_speed": "60-80"
+      },
+      "recommendationResult": [
+        {
+          "shot": "Sweep Shot",
+          "confidence": 86,
+          "matchCount": 23,
+          "description": "Data unavailable"
+        }
+      ],
+      "created_at": "2026-04-20T09:37:15.418Z"
+    }
+  ]
+}
